@@ -1,0 +1,6 @@
+{
+  "name": "ForenX AI",
+  "description": "AI-Powered Digital Forensics Investigation Platform featuring multi-agent workflow analysis, virtual device sandbox, evidence classification, and automated SOC investigation reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
